@@ -1,0 +1,945 @@
+[
+  {
+    "name": "Chairman & CEO",
+    "slug": "chairman-ceo",
+    "is_leaf": false,
+    "children": [
+      {
+        "name": "President – Planning & Transformation",
+        "slug": "president-planning-transformation",
+        "is_leaf": true,
+        "type": "Services/Others",
+        "side": "left",
+        "direction": "vertical"
+      },
+      {
+        "name": "Corporate Communication",
+        "slug": "corporate-communication",
+        "is_leaf": true,
+        "type": "Services/Others",
+        "side": "left",
+        "direction": "vertical"
+      },
+      {
+        "name": "Corporate Internal Audit",
+        "slug": "corporate-internal-audit",
+        "is_leaf": true,
+        "type": "Services/Others",
+        "side": "left",
+        "direction": "vertical"
+      },
+      {
+        "name": "Security",
+        "slug": "security",
+        "is_leaf": true,
+        "type": "Services/Others",
+        "side": "left",
+        "direction": "vertical"
+      },
+      {
+        "name": "MCoDP",
+        "slug": "mcodp",
+        "is_leaf": true,
+        "type": "Services/Others",
+        "side": "left",
+        "direction": "vertical"
+      },
+      {
+        "name": "CVO",
+        "slug": "cvo",
+        "is_leaf": true,
+        "type": "Services/Others",
+        "side": "right",
+        "direction": "vertical"
+      },
+      {
+        "name": "Company Secretary",
+        "slug": "company-secretary",
+        "is_leaf": true,
+        "type": "Services/Others",
+        "side": "right",
+        "direction": "vertical"
+      },
+      {
+        "name": "CIO",
+        "slug": "cio",
+        "is_leaf": true,
+        "type": "Services/Others",
+        "side": "right",
+        "direction": "vertical"
+      },
+      {
+        "name": "CISO",
+        "slug": "ciso",
+        "is_leaf": true,
+        "type": "Services/Others",
+        "side": "right",
+        "direction": "vertical"
+      },
+      {
+        "name": "Digital & Tech.",
+        "slug": "digital-tech",
+        "is_leaf": true,
+        "type": "Services/Others",
+        "side": "right",
+        "direction": "vertical"
+      },
+      {
+        "name": "Corporate HSE",
+        "slug": "corporate-hse",
+        "is_leaf": false,
+        "side": "right",
+        "children": [
+          {
+            "name": "Fire Services",
+            "slug": "fire-services",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          }
+        ],
+        "type": "Services/Others",
+        "direction": "vertical"
+      },
+      {
+        "name": "Director – Production",
+        "slug": "director-production",
+        "is_leaf": false,
+        "children": [
+          {
+            "name": "P&DD",
+            "slug": "pdd",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "left",
+            "direction": "vertical"
+          },
+          {
+            "name": "Ahmedabad",
+            "slug": "ahmedabad",
+            "is_leaf": true,
+            "type": "Asset",
+            "side": "left",
+            "direction": "vertical"
+          },
+          {
+            "name": "Mehsana",
+            "slug": "mehsana",
+            "is_leaf": true,
+            "type": "Asset",
+            "side": "left",
+            "direction": "vertical"
+          },
+          {
+            "name": "Ankleshwar",
+            "slug": "ankleshwar",
+            "is_leaf": true,
+            "type": "Asset",
+            "side": "left",
+            "direction": "vertical"
+          },
+          {
+            "name": "Cambay",
+            "slug": "cambay",
+            "is_leaf": true,
+            "type": "Asset",
+            "side": "left",
+            "direction": "vertical"
+          },
+          {
+            "name": "Assam",
+            "slug": "assam",
+            "is_leaf": true,
+            "type": "Asset",
+            "side": "left",
+            "direction": "vertical"
+          },
+          {
+            "name": "Jorhat",
+            "slug": "jorhat",
+            "is_leaf": true,
+            "type": "Asset",
+            "side": "left",
+            "direction": "vertical"
+          },
+          {
+            "name": "Tripura",
+            "slug": "tripura",
+            "is_leaf": true,
+            "type": "Asset",
+            "side": "left",
+            "direction": "vertical"
+          },
+          {
+            "name": "CBM Bokaro",
+            "slug": "cbm-bokaro",
+            "is_leaf": true,
+            "type": "Asset",
+            "side": "left",
+            "direction": "vertical"
+          },
+          {
+            "name": "Rajahmundry",
+            "slug": "rajahmundry",
+            "is_leaf": true,
+            "type": "Asset",
+            "side": "left",
+            "direction": "vertical"
+          },
+          {
+            "name": "Cauvery",
+            "slug": "cauvery-production",
+            "is_leaf": true,
+            "type": "Asset",
+            "side": "left",
+            "direction": "vertical"
+          },
+          {
+            "name": "IPEOT",
+            "slug": "ipeot",
+            "is_leaf": true,
+            "type": "Institute",
+            "side": "left",
+            "direction": "vertical"
+          },
+          {
+            "name": "EPEC",
+            "slug": "epec",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "left",
+            "direction": "vertical"
+          },
+          {
+            "name": "Hazira Plant",
+            "slug": "hazira-plant",
+            "is_leaf": true,
+            "type": "Plant",
+            "side": "left",
+            "direction": "vertical"
+          },
+          {
+            "name": "President – Western Offshore",
+            "slug": "president-western-offshore",
+            "is_leaf": false,
+            "side": "right",
+            "children": [
+              {
+                "name": "Mumbai High",
+                "slug": "mumbai-high",
+                "is_leaf": true,
+                "type": "Asset",
+                "side": "right",
+                "direction": "vertical"
+              },
+              {
+                "name": "Bassein & Satellite",
+                "slug": "bassein-satellite",
+                "is_leaf": true,
+                "type": "Asset",
+                "side": "right",
+                "direction": "vertical"
+              },
+              {
+                "name": "Neelam & Heera",
+                "slug": "neelam-heera",
+                "is_leaf": true,
+                "type": "Asset",
+                "side": "right",
+                "direction": "vertical"
+              },
+              {
+                "name": "Offshore Logistics",
+                "slug": "offshore-logistics",
+                "is_leaf": true,
+                "type": "Services/Others",
+                "side": "right",
+                "direction": "vertical"
+              },
+              {
+                "name": "Drilling Services (Shallow Water)",
+                "slug": "drilling-services-shallow-water",
+                "is_leaf": true,
+                "type": "Services/Others",
+                "side": "right",
+                "direction": "vertical"
+              },
+              {
+                "name": "Head Logging Services",
+                "slug": "head-logging-services",
+                "is_leaf": true,
+                "type": "Services/Others",
+                "side": "right",
+                "direction": "vertical"
+              },
+              {
+                "name": "Head Well Services",
+                "slug": "head-well-services",
+                "is_leaf": true,
+                "type": "Services/Others",
+                "side": "right",
+                "direction": "vertical"
+              },
+              {
+                "name": "Head AIMS",
+                "slug": "head-aims",
+                "is_leaf": true,
+                "type": "Services/Others",
+                "side": "right",
+                "direction": "vertical"
+              },
+              {
+                "name": "Head Pipeline",
+                "slug": "head-pipeline",
+                "is_leaf": true,
+                "type": "Services/Others",
+                "side": "right",
+                "direction": "vertical"
+              },
+              {
+                "name": "Offshore Finance",
+                "slug": "offshore-finance",
+                "is_leaf": true,
+                "type": "Services/Others",
+                "side": "right",
+                "direction": "vertical"
+              }
+            ],
+            "type": "Services/Others",
+            "direction": "vertical"
+          },
+          {
+            "name": "Eastern Offshore",
+            "slug": "eastern-offshore",
+            "is_leaf": true,
+            "type": "Asset",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "Production Services",
+            "slug": "production-services",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "Uran Plant",
+            "slug": "uran-plant",
+            "is_leaf": true,
+            "type": "Plant",
+            "side": "right",
+            "direction": "vertical"
+          }
+        ],
+        "type": "Director",
+        "direction": "horizontal"
+      },
+      {
+        "name": "Director – Technology & Field Services",
+        "slug": "director-technology-field-services",
+        "is_leaf": false,
+        "children": [
+          {
+            "name": "Drilling Services (Deep Water)",
+            "slug": "drilling-services-deep-water",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "Drilling Services (Onshore)",
+            "slug": "drilling-services-onshore",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "Corporate Drilling Services",
+            "slug": "corporate-drilling-services",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "Corporate Well Services",
+            "slug": "corporate-well-services",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "Well Stimulation",
+            "slug": "well-stimulation",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "Technical Services",
+            "slug": "technical-services",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "Asset Integrity (Onshore)",
+            "slug": "asset-integrity-onshore",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "IDWE",
+            "slug": "idwe",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "OEC",
+            "slug": "oec",
+            "is_leaf": true,
+            "type": "Trust",
+            "side": "right",
+            "direction": "vertical"
+          }
+        ],
+        "type": "Director",
+        "direction": "horizontal"
+      },
+      {
+        "name": "Director – Exploration",
+        "slug": "director-exploration",
+        "is_leaf": false,
+        "children": [
+          {
+            "name": "Western Offshore",
+            "slug": "western-offshore",
+            "is_leaf": true,
+            "type": "Basin",
+            "side": "left",
+            "direction": "vertical"
+          },
+          {
+            "name": "Western Onshore",
+            "slug": "western-onshore",
+            "is_leaf": false,
+            "side": "left",
+            "children": [
+              {
+                "name": "Jodhpur",
+                "slug": "jodhpur",
+                "is_leaf": true,
+                "type": "Basin",
+                "side": "left",
+                "direction": "vertical"
+              }
+            ],
+            "type": "Basin",
+            "direction": "vertical"
+          },
+          {
+            "name": "Assam & AA",
+            "slug": "assam-aa",
+            "is_leaf": false,
+            "side": "left",
+            "children": [
+              {
+                "name": "Head Forward Base, Silchar",
+                "slug": "head-forward-base-silchar",
+                "is_leaf": true,
+                "type": "Institute",
+                "side": "left",
+                "direction": "vertical"
+              },
+              {
+                "name": "INBIGS",
+                "slug": "inbigs",
+                "is_leaf": true,
+                "type": "Institute",
+                "side": "left",
+                "direction": "vertical"
+              }
+            ],
+            "type": "Basin",
+            "direction": "vertical"
+          },
+          {
+            "name": "Cauvery",
+            "slug": "cauvery-exploration",
+            "is_leaf": true,
+            "type": "Basin",
+            "side": "left",
+            "direction": "vertical"
+          },
+          {
+            "name": "KG-PG",
+            "slug": "kg-pg",
+            "is_leaf": true,
+            "type": "Basin",
+            "side": "left",
+            "direction": "vertical"
+          },
+          {
+            "name": "Frontier",
+            "slug": "frontier",
+            "is_leaf": true,
+            "type": "Basin",
+            "side": "left",
+            "direction": "vertical"
+          },
+          {
+            "name": "MBA",
+            "slug": "mba",
+            "is_leaf": true,
+            "type": "Basin",
+            "side": "left",
+            "direction": "vertical"
+          },
+          {
+            "name": "Seismic Project API",
+            "slug": "seismic-project-api",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "left",
+            "direction": "vertical"
+          },
+          {
+            "name": "Corp. Operation Geology",
+            "slug": "corp-operation-geology",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "left",
+            "direction": "vertical"
+          },
+          {
+            "name": "Deep Water Mission",
+            "slug": "deep-water-mission",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "E&DD",
+            "slug": "edd",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "Logging Services",
+            "slug": "logging-services",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "Geophysical Services",
+            "slug": "geophysical-services",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "Corporate Chemistry",
+            "slug": "corporate-chemistry",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "EPATE",
+            "slug": "epate",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "Knowledge Mgmnt.",
+            "slug": "knowledge-management",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "Exploration Digital Space",
+            "slug": "exploration-digital-space",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "GEOPIC",
+            "slug": "geopic",
+            "is_leaf": true,
+            "type": "Institute",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "IRS",
+            "slug": "irs",
+            "is_leaf": true,
+            "type": "Institute",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "KDMIPE",
+            "slug": "kdmipe",
+            "is_leaf": true,
+            "type": "Institute",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "CEWELL",
+            "slug": "cewell",
+            "is_leaf": true,
+            "type": "Institute",
+            "side": "right",
+            "direction": "vertical"
+          }
+        ],
+        "type": "Director",
+        "direction": "horizontal"
+      },
+      {
+        "name": "Director – Strategy & Corp Affairs",
+        "slug": "director-strategy-corp-affairs",
+        "is_leaf": false,
+        "children": [
+          {
+            "name": "Corporate Strategy",
+            "slug": "corporate-strategy",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "Exploration JV Assets & BD",
+            "slug": "exploration-jv-assets-bd",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "Production JV Assets & BD",
+            "slug": "production-jv-assets-bd",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "JV & BD (DS + NE)",
+            "slug": "jv-bd-ds-ne",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "CM&SG",
+            "slug": "cmsg",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "Marketing",
+            "slug": "marketing",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "Legal",
+            "slug": "legal",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "MIND",
+            "slug": "mind",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "CPD",
+            "slug": "cpd",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "Inventory Stock and Disposal",
+            "slug": "inventory-stock-disposal",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "Dahej C2-C3 Plant",
+            "slug": "dahej-c2-c3-plant",
+            "is_leaf": true,
+            "type": "Plant",
+            "side": "right",
+            "direction": "vertical"
+          }
+        ],
+        "type": "Director",
+        "direction": "horizontal"
+      },
+      {
+        "name": "Director – Human Resources",
+        "slug": "director-human-resources",
+        "is_leaf": false,
+        "children": [
+          {
+            "name": "Corporate ER",
+            "slug": "corporate-er",
+            "is_leaf": false,
+            "side": "right",
+            "children": [
+              {
+                "name": "Medical Services",
+                "slug": "medical-services",
+                "is_leaf": true,
+                "type": "Services/Others",
+                "side": "right",
+                "direction": "vertical"
+              }
+            ],
+            "type": "Services/Others",
+            "direction": "vertical"
+          },
+          {
+            "name": "Corporate HRD",
+            "slug": "corporate-hrd",
+            "is_leaf": false,
+            "side": "right",
+            "children": [
+              {
+                "name": "HR Strategy",
+                "slug": "hr-strategy",
+                "is_leaf": true,
+                "type": "Services/Others",
+                "side": "right",
+                "direction": "vertical"
+              }
+            ],
+            "type": "Services/Others",
+            "direction": "vertical"
+          },
+          {
+            "name": "CSR",
+            "slug": "csr",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "HR Services, Dehradun",
+            "slug": "hr-services-dehradun",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "HR Services, Delhi",
+            "slug": "hr-services-delhi",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "HR Services, Mumbai",
+            "slug": "hr-services-mumbai",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "Infrastructure",
+            "slug": "infrastructure",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "SDCs",
+            "slug": "sdcs",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "ONGC Academy",
+            "slug": "ongc-academy",
+            "is_leaf": true,
+            "type": "Institute",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "ATI",
+            "slug": "ati",
+            "is_leaf": true,
+            "type": "Institute",
+            "side": "right",
+            "direction": "vertical"
+          }
+        ],
+        "type": "Director",
+        "direction": "horizontal"
+      },
+      {
+        "name": "Director – Finance",
+        "slug": "director-finance",
+        "is_leaf": false,
+        "children": [
+          {
+            "name": "Corporate Finance",
+            "slug": "corporate-finance",
+            "is_leaf": false,
+            "side": "right",
+            "children": [
+              {
+                "name": "Corporate Accounts",
+                "slug": "corporate-accounts",
+                "is_leaf": true,
+                "type": "Services/Others",
+                "side": "right",
+                "direction": "vertical"
+              },
+              {
+                "name": "Taxation",
+                "slug": "taxation",
+                "is_leaf": true,
+                "type": "Services/Others",
+                "side": "right",
+                "direction": "vertical"
+              },
+              {
+                "name": "Budget",
+                "slug": "budget",
+                "is_leaf": true,
+                "type": "Services/Others",
+                "side": "right",
+                "direction": "vertical"
+              },
+              {
+                "name": "PAS",
+                "slug": "pas",
+                "is_leaf": true,
+                "type": "Services/Others",
+                "side": "right",
+                "direction": "vertical"
+              }
+            ],
+            "type": "Services/Others",
+            "direction": "vertical"
+          },
+          {
+            "name": "Treasury & Investor Relation",
+            "slug": "treasury-investor-relation",
+            "is_leaf": false,
+            "side": "right",
+            "children": [
+              {
+                "name": "Commercial",
+                "slug": "commercial",
+                "is_leaf": true,
+                "type": "Services/Others",
+                "side": "right",
+                "direction": "vertical"
+              },
+              {
+                "name": "SFS",
+                "slug": "sfs",
+                "is_leaf": true,
+                "type": "Services/Others",
+                "side": "right",
+                "direction": "vertical"
+              }
+            ],
+            "type": "Services/Others",
+            "direction": "vertical"
+          },
+          {
+            "name": "Risk Management",
+            "slug": "risk-management",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "Cost Control & Efficiency",
+            "slug": "cost-control-efficiency",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "Head M&A",
+            "slug": "head-ma",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          },
+          {
+            "name": "Head Commercial Trading",
+            "slug": "head-commercial-trading",
+            "is_leaf": true,
+            "type": "Services/Others",
+            "side": "right",
+            "direction": "vertical"
+          }
+        ],
+        "type": "Director",
+        "direction": "horizontal"
+      }
+    ],
+    "type": "Chairman",
+    "direction": "horizontal"
+  }
+]

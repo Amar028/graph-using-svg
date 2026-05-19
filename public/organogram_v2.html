@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organizational Structure</title>
+    <style>
+        :root {
+            --c-chairman: #006847;
+            --c-director: #004b87;
+            --c-asset: #00a9e0;
+            --c-basin: #aeb5e6;
+            --c-plant: #41b6c4;
+            --c-institute: #d1d3d4;
+            --c-services: #e4f0f8;
+            --c-text-light: #ffffff;
+            --c-text-dark: #333333;
+            --c-line: #888888;
+            --c-trust-border: #333333;
+            --spine-width: 380px;
+            --spine-gap: 4px;
+            /* Gap from spine to box */
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: radial-gradient(circle at top center, #ffffff 0%, #eef5fc 100%);
+            margin: 0;
+            padding: 20px;
+            color: var(--c-text-dark);
+            min-height: 100vh;
+        }
+
+        h1 {
+            text-align: center;
+            color: #a00000;
+            margin-bottom: 40px;
+            font-size: 2.2rem;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: bold;
+        }
+
+        .org-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: max-content;
+            min-width: 100%;
+            padding-bottom: 100px;
+        }
+
+        /* Basic Node Styles */
+        .node {
+            padding: 3px 5px;
+            border-radius: 1px;
+            font-size: 8.5px;
+            font-weight: bold;
+            text-align: center;
+            box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+            position: relative;
+            z-index: 5;
+            width: 100px;
+            box-sizing: border-box;
+            line-height: 1.1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 24px;
+            background-color: #fff;
+        }
+
+        .node.chairman {
+            background-color: var(--c-chairman);
+            color: var(--c-text-light);
+            font-size: 12px;
+            width: 220px;
+            padding: 8px;
+            min-height: 32px;
+        }
+
+        .node.director {
+            background-color: var(--c-director);
+            color: var(--c-text-light);
+            font-size: 10px;
+            width: 140px;
+            height: 38px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .node.asset {
+            background-color: var(--c-asset);
+            color: var(--c-text-light);
+        }
+
+        .node.basin {
+            background-color: var(--c-basin);
+            color: var(--c-text-dark);
+        }
+
+        .node.plant {
+            background-color: var(--c-plant);
+            color: var(--c-text-light);
+        }
+
+        .node.institute {
+            background-color: var(--c-institute);
+            color: var(--c-text-dark);
+        }
+
+        .node.services {
+            background-color: var(--c-services);
+            color: var(--c-text-dark);
+        }
+
+        .node.trust {
+            background-color: transparent;
+            border: 1px dashed var(--c-trust-border);
+            color: var(--c-text-dark);
+            box-shadow: none;
+        }
+
+        /* Adaptive Grid Spine */
+        .spine-container {
+            display: grid;
+            grid-template-columns: 1fr 1px 1fr;
+            position: relative;
+            padding: 0;
+            width: fit-content;
+            margin: 0 auto;
+        }
+
+        /* pure-right: Shift spine left but keep a 10px margin */
+        .spine-container.pure-right {
+            grid-template-columns: 10px 1px 1fr;
+            margin-left: 0;
+        }
+
+        /* pure-left: Shift spine right but keep a 10px margin */
+        .spine-container.pure-left {
+            grid-template-columns: 1fr 1px 10px;
+            margin-right: 0;
+        }
+
+        .spine-line {
+            grid-column: 2;
+            width: 1px;
+            height: 100%;
+            background-color: var(--c-line);
+            position: relative;
+            z-index: 1;
+        }
+
+        .spine-column {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            position: relative;
+            z-index: 5;
+            min-width: 0;
+        }
+
+        .spine-column.left {
+            grid-column: 1;
+            align-items: flex-end;
+            padding-right: var(--spine-gap);
+        }
+
+        /* Ensure node box inside left wrapper stays right-anchored to spine */
+        .spine-column.left .node-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+        }
+
+        .spine-column.right {
+            grid-column: 3;
+            align-items: flex-start;
+            padding-left: var(--spine-gap);
+        }
+
+        /* Ensure node box inside right wrapper stays left-anchored to spine */
+        .spine-column.right .node-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        /* Director headers are ALWAYS centered — adaptive shifting applies only to child spines */
+
+        /* Alignment for director headers above shifted spines */
+        .director-branch.pure-right {
+            align-items: flex-start;
+        }
+
+        .director-branch.pure-left {
+            align-items: flex-end;
+        }
+
+        .director-branch.mixed {
+            align-items: center;
+        }
+
+        /* Connectors for independent columns */
+        .spine-column.left .node-wrapper::after {
+            content: '';
+            position: absolute;
+            right: calc(-1 * var(--spine-gap));
+            top: 13px;
+            width: var(--spine-gap);
+            height: 1px;
+            background-color: var(--c-line);
+        }
+
+        .spine-column.right .node-wrapper::before {
+            content: '';
+            position: absolute;
+            left: calc(-1 * var(--spine-gap));
+            top: 13px;
+            width: var(--spine-gap);
+            height: 1px;
+            background-color: var(--c-line);
+        }
+
+        /* Directors Layout */
+        .directors-row {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 0;
+            margin-top: 0;
+            position: relative;
+        }
+
+        /* Horizontal bus line drawn dynamically by JS via --line-left / --line-right */
+        .directors-row::before {
+            content: '';
+            position: absolute;
+            top: -30px;
+            left: var(--line-left, 0);
+            right: var(--line-right, 0);
+            height: 1px;
+            background-color: var(--c-line);
+        }
+
+        .director-branch {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-width: 200px;
+            flex-shrink: 1;
+            position: relative;
+            padding: 0 4px;
+        }
+
+        /* Vertical line from bus line down — anchored to the director node box itself */
+        .node.director::before {
+            content: '';
+            position: absolute;
+            top: -30px;
+            left: 50%;
+            width: 1px;
+            height: 30px;
+            background-color: var(--c-line);
+            transform: translateX(-50%);
+            z-index: 0;
+        }
+
+
+        .sub-spine-container {
+            margin-top: 10px;
+            display: flex;
+        }
+
+        /* Left-side children: anchor sub-spine to the RIGHT (flush with spine) */
+        .spine-column.left .sub-spine-container {
+            justify-content: flex-end;
+        }
+
+        /* Right-side children: anchor sub-spine to the LEFT (flush with spine) */
+        .spine-column.right .sub-spine-container {
+            justify-content: flex-start;
+        }
+
+        .legend {
+            position: fixed !important;
+            bottom: 20px !important;
+            right: 20px !important;
+            left: auto !important;
+            transform: none !important;
+            display: flex;
+            gap: 15px;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 10px 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 10px;
+            font-weight: bold;
+        }
+
+        .legend-box {
+            width: 14px;
+            height: 14px;
+            border: 1px solid #ddd;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Organizational Structure</h1>
+
+    <div id="org-container" class="org-container"></div>
+
+    <div class="legend">
+        <div class="legend-item">
+            <div class="legend-box" style="background-color: var(--c-asset)"></div> Asset
+        </div>
+        <div class="legend-item">
+            <div class="legend-box" style="background-color: var(--c-basin)"></div> Basin
+        </div>
+        <div class="legend-item">
+            <div class="legend-box" style="background-color: var(--c-plant)"></div> Plant
+        </div>
+        <div class="legend-item">
+            <div class="legend-box" style="background-color: var(--c-institute)"></div> Institute
+        </div>
+        <div class="legend-item">
+            <div class="legend-box" style="background-color: var(--c-services)"></div> Services / Others
+        </div>
+        <div class="legend-item">
+            <div class="legend-box" style="border: 1px dashed var(--c-trust-border)"></div> Trust
+        </div>
+    </div>
+
+    <script>
+        const TYPE_CLASSES = {
+            'Asset': 'asset',
+            'Basin': 'basin',
+            'Plant': 'plant',
+            'Institute': 'institute',
+            'Services/Others': 'services',
+            'Trust': 'trust',
+            'Director': 'director',
+            'Chairman': 'chairman'
+        };
+
+        function renderSpine(nodes, containerWidth = '220px') {
+            if (!nodes || nodes.length === 0) return '';
+
+            const lefts = nodes.filter(n => n.side === 'left');
+            const rights = nodes.filter(n => n.side === 'right');
+
+            let layoutClass = 'mixed';
+            if (lefts.length > 0 && rights.length === 0) layoutClass = 'pure-left';
+            else if (rights.length > 0 && lefts.length === 0) layoutClass = 'pure-right';
+
+            let html = `<div class="spine-container ${layoutClass}" style="--spine-width: ${containerWidth}">`;
+
+            // Left Column
+            if (layoutClass !== 'pure-right') {
+                html += `<div class="spine-column left">`;
+                lefts.forEach(node => {
+                    const hasChildren = node.children && node.children.length > 0;
+                    const nodeClass = TYPE_CLASSES[node.type] || 'services';
+                    const trustClass = (node.name === 'OEC' || node.type === 'Trust') ? ' trust' : '';
+                    html += `<div class="node-wrapper ${hasChildren ? 'has-children-spine' : ''}" style="position:relative">`;
+                    html += `<div class="node ${nodeClass}${trustClass}">${node.name}</div>`;
+                    if (hasChildren) {
+                        html += `<div class="sub-spine-container">${renderSpine(node.children, '100px')}</div>`;
+                    }
+                    html += `</div>`;
+                });
+                html += `</div>`;
+            }
+
+            // Spine Line
+            html += `<div class="spine-line"></div>`;
+
+            // Right Column
+            if (layoutClass !== 'pure-left') {
+                html += `<div class="spine-column right">`;
+                rights.forEach(node => {
+                    const hasChildren = node.children && node.children.length > 0;
+                    const nodeClass = TYPE_CLASSES[node.type] || 'services';
+                    const trustClass = (node.name === 'OEC' || node.type === 'Trust') ? ' trust' : '';
+                    html += `<div class="node-wrapper ${hasChildren ? 'has-children-spine' : ''}" style="position:relative">`;
+                    html += `<div class="node ${nodeClass}${trustClass}">${node.name}</div>`;
+                    if (hasChildren) {
+                        html += `<div class="sub-spine-container">${renderSpine(node.children, '100px')}</div>`;
+                    }
+                    html += `</div>`;
+                });
+                html += `</div>`;
+            }
+
+            html += `</div>`;
+            return html;
+        }
+
+        fetch('json/folder_structure_spine.json')
+            .then(res => res.json())
+            .then(data => {
+                const ceoNode = data[0];
+                const children = ceoNode.children || [];
+
+                const staffNodes = [];
+                const directorNodes = [];
+
+                children.forEach(child => {
+                    if (child.type === 'Director') {
+                        directorNodes.push(child);
+                    } else {
+                        staffNodes.push(child);
+                    }
+                });
+
+                let html = '';
+
+                // 1. Chairman
+                html += `<div class="node chairman">${ceoNode.name}</div>`;
+
+                // Vertical line from Chairman to staff spine
+                html += `<div class="stem-vertical" style="height: 1px;"></div>`;
+
+                // 2. Staff Spine
+                html += renderSpine(staffNodes, '320px');
+
+                // Vertical line from staff spine to directors row distribution line
+                html += `<div class="stem-vertical" style="height: 30px;"></div>`;
+
+                // 3. Directors Row
+                html += `<div class="directors-row">`;
+                directorNodes.forEach(dir => {
+                    const hasLeft = dir.children.some(c => c.side === 'left');
+                    const hasRight = dir.children.some(c => c.side === 'right');
+                    let branchLayout = 'mixed';
+                    if (hasLeft && !hasRight) branchLayout = 'pure-left';
+                    else if (hasRight && !hasLeft) branchLayout = 'pure-right';
+
+                    html += `<div class="director-branch ${branchLayout}">`;
+                    html += `<div class="node director">${dir.name}</div>`;
+
+                    // Vertical line from director header to its sub-spine
+                    if (dir.children && dir.children.length > 0) {
+                        html += `<div class="stem-vertical" style="height: 1px;"></div>`;
+                        // Determine spine width based on branch complexity
+                        const isComplex = dir.children.length > 8;
+                        html += renderSpine(dir.children, isComplex ? '320px' : '160px');
+                    }
+
+                    html += `</div>`;
+                });
+                html += `</div>`;
+
+                document.getElementById('org-container').innerHTML = html;
+
+                // Dynamic top line: span from center of first director node to center of last
+                const row = document.querySelector('.directors-row');
+                const directorNodeEls = Array.from(row.querySelectorAll('.node.director'));
+                if (directorNodeEls.length > 1) {
+                    const rowRect = row.getBoundingClientRect();
+                    const first = directorNodeEls[0].getBoundingClientRect();
+                    const last = directorNodeEls[directorNodeEls.length - 1].getBoundingClientRect();
+                    const lineLeft = first.left + first.width / 2 - rowRect.left;
+                    const lineRight = rowRect.right - (last.right - last.width / 2);
+                    row.style.setProperty('--line-left', `${lineLeft}px`);
+                    row.style.setProperty('--line-right', `${lineRight}px`);
+                }
+            })
+            .catch(err => console.error("Error loading JSON:", err));
+    </script>
+</body>
+
+</html>
